@@ -6,9 +6,13 @@ Blocks (two) to control the max energy to pass on grid.
 ![image](https://raw.githubusercontent.com/thiago1255/IndustrialWiresPlus/MC1.12/twoBlocks.png)
 
 -Connect one electrical wire at each side (IN & OUT).
+
 -Connect redstone wire at IN side.
 ## How to use ?
 Apply redstone signals on White and Orange signals:
+
 -White is first digit.
+
 -Orange is the second.
+
 (try click on IN side with empty hand to check values)
