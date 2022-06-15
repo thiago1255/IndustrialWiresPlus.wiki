@@ -5,7 +5,8 @@ Blocks (two) to control the max energy to pass on grid.
 -Place the IN and OUT part together like showed in image:
 ![image](https://raw.githubusercontent.com/thiago1255/IndustrialWiresPlus/MC1.12/twoBlocks.png)
 
--Connect one electrical wire at each side (IN & OUT).
+-Connect one electrical wire at each side (IN & OUT), but connect first on IN side.
+    (if dont connect in any side, break both and replace)
 
 -Connect redstone wire at IN side.
 ## How to use ?
