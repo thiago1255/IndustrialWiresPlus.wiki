@@ -1,1 +1,1 @@
-Consider checking the in game manual, readme, or ask me :)
+Consider checking the in game manual, readme, issues, or ask me :)
